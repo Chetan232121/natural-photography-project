@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>W3.CSS Template</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
+    <style>
+        body,
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: "Karma", sans-serif
+        }
+
+        .w3-bar-block .w3-bar-item {
+            padding: 20px
+        }
+
+        .green{
+            color:green
+        }
+
+        .darkgreen{
+            color: darkgreen;
+        }
+
+        *{
+            background-color:lightgreen
+        }
+        .ok{
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sidebar (hidden by default) -->
+    <nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left"
+        style="display:none;z-index:2;width:40%;min-width:300px" id="mySidebar">
+        <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button">Close Menu</a>
+        <a href="#food" onclick="w3_close()" class="w3-bar-item w3-button">Nature</a>
+        <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button">About</a>
+    </nav>
+
+    <!-- Top menu -->
+    <div class="w3-top">
+        <div class="w3-white w3-xlarge">
+            <div class="ok w3-button w3-padding-16 w3-left" onclick="w3_open()">☰</div>
+            <div class="w3-right w3-padding-16 darkgreen">Mail</div>
+            <div class="w3-center w3-padding-16 darkgreen"><span style="color:orange ;" >M</span> A<span style="color:orange;" >H</span>ARASHTRA NATURE</div>
+        </div>
+    </div>
+
+    <!-- !PAGE CONTENT! -->
+    <div class="top_img">
+        <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/mnp-slider-img.png" alt="">
+    </div>
+    <div class="w3-main w3-content w3-padding" style="max-width:1200px;margin-top:100px">
+        <div class="top_text">
+            <h1 class="w3-center green">Maharashtra Nature Park - A Green Emerald of Mumbai City</h1>
+            <p>Established with the aim to provide education and to generate awareness about Nature Conservation, Maharashtra Nature Park (MNP) with its wonderful settings and rich biodiversity makes ideal place for this purpose.
+
+                Developed on an erstwhile garbage dumping ground area, MNP has vast expenses of manmade forest and its also surrounded by the natural ecosystem of the mangrove forests of Mithi River.
+                
+                Maintained strictly to conserve its Natural Heritage (with the focus to conserve all life forms those who have made Nature Park their home), while on visit to MNP every visitor fails to remember that he is still very much in the heart of the city.
+                
+                Visitors eager to come here again and again are vouching that Nature Park makes ideal place to study biodiversity and to learn Nature ethics in absolute relaxed atmosphere.</p>
+        </div>
+
+        <!-- First Photo Grid-->
+        <div class="w3-row-padding w3-padding-16 w3-center" id="food">
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/06/flora-img-0034.jpg" alt="Flora" style="width:100%">
+                <h3>Flora</h3>
+                <p>There are today nearly 14000 plants of some varieties, including woody trees and a wealth of herbs and shrubs.</p>
+            </div>
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/Snakes-img-002.jpg" alt="Reptiles" style="width:100%">
+                <h3>Reptiles</h3>
+                <p>Feeding on the rodents living on the landfill site, snakes become an integral part of MNP ecology along with the process of it becomeing woodland.
+                </p>
+            </div>
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/Spiders-in-MNPS.jpg" alt="Spiders" style="width:100%">
+                <h3>Spiders</h3>
+                <p>Spiders holds a reputation of scary,ugly and creepy animal and hence most ignored and feared.</p>
+            </div>
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/06/mammals-img01.jpg" alt="Mammals" style="width:100%">
+                <h3>Mammals</h3>
+                <p>The mammals regularly reported from here include spacies of bats and rodents. the striped squirrels can be sighted regularly.</p>
+            </div>
+        </div>
+
+        <!-- Second Photo Grid-->
+        <div class="w3-row-padding w3-padding-16 w3-center">
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/Bird-img-003.jpg" alt="Birds" style="width:100%">
+                <h3>Birds</h3>
+                <p>The scarcity of space and greed for natural resources by hummans is pushing the birds to the brink of extinction Balancing between the development and the needs of wildlife has never been easy.</p>
+            </div>
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/butterfly-img-002.jpg" alt="Butterfly" style="width:100%">
+                <h3>Butterfly</h3>
+                <p>For most of us introduction to wilderness starts with running behind butterflies which are seen around our homes, parks or gardens.
+                </p>
+            </div>
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/Slider3.jpg" alt="slider" style="width:100%">
+                <h3>The Perfect Sandwich, A Real Classic</h3>
+                <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+            </div>
+            <div class="w3-quarter">
+                <img src="https://maharashtranaturepark.org/wp-content/uploads/2019/05/slider5.jpg" alt="Tree" style="width:100%">
+                <h3>Tree</h3>
+                <p>Lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="w3-center w3-padding-32">
+            <div class="w3-bar">
+                <a href="#" class="w3-bar-item w3-button w3-hover-black">«</a>
+                <a href="#" class="w3-bar-item w3-black w3-button">1</a>
+                <a href="gallery.html" class="w3-bar-item w3-button w3-hover-black">2</a>
+                <a href="#" class="w3-bar-item w3-button w3-hover-black">3</a>
+                <a href="#" class="w3-bar-item w3-button w3-hover-black">4</a>
+                <a href="#" class="w3-bar-item w3-button w3-hover-black">»</a>
+            </div>
+        </div>
+
+        <hr id="about">
+
+        <!-- About Section -->
+        <div class="w3-container w3-padding-32 w3-center">
+            <h3>A Green Emerald of Mumbai City</h3><br>
+            <p>Since 1994 MNPS has the aim to provide education and to generate
+                awareness about Nature Conservation.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfdcir-7gassV_R_eYVtDL9oRRpC5jvRbuEw&usqp=CAU" alt="Me" class="w3-image" style="display:block;margin:auto" width="800"
+                height="533">
+            <!-- <div class="w3-padding-32">
+                <h4><b>I am Who I Am!</b></h4>
+                <h6><i>With Passion For Real, Good Food</i></h6>
+               
+            </div> -->
+        </div>
+        <hr>
+
+        <!-- Footer -->
+        <footer class="w3-row-padding w3-padding-32">
+            <div class="w3-third">
+                <h3>FOOTER</h3>
+                <p>The state has three crucial biogeographic zones, namely Western Ghats, Deccan Plateau, and the West coast. The Ghats nurture endemic species, Deccan Plateau provides for vast mountain ranges and grasslands while the coast is home to littoral and swamp forests. Flora of Maharashtra is heterogeneous in composition.</p>
+                <p>Powered by : CHETAN AND HIS TEAM </p>
+            </div>
+
+            <div class="w3-third">
+                <h3>BLOG POSTS</h3>
+                <ul class="w3-ul w3-hoverable">
+                    <li class="w3-padding-16">
+                        <img src="https://img.freepik.com/free-psd/3d-circle-with-facebook-logo-isolated-transparent-background_125540-3726.jpg?w=740&t=st=1701174395~exp=1701174995~hmac=92a790bad25b25daf57cfebb4b50283b680ddb23357b8f2c4d552ec7fac8f2cc" class="w3-left w3-margin-right" style="width:50px">
+                        <span class="w3-large">Facebook</span><br>
+                        <span>Join</span>
+                    </li>
+                    <li class="w3-padding-16">
+                        <img src="https://cdn.icon-icons.com/icons2/2972/PNG/512/twitter_logo_icon_186891.png" class="w3-left w3-margin-right" style="width:50px">
+                        <span class="w3-large">Twitter</span><br>
+                        <span>join</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="w3-third w3-serif">
+                <h3>POPULAR TAGS</h3>
+                <p>
+                    <span class="w3-tag w3-black w3-margin-bottom">naturephotography</span> <span
+                        class="w3-tag w3-dark-grey w3-small w3-margin-bottom">naturelovers</span> <span
+                        class="w3-tag w3-dark-grey w3-small w3-margin-bottom">wildlife</span>
+                    <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">amazingnature</span> <span
+                        class="w3-tag w3-dark-grey w3-small w3-margin-bottom">tree</span>
+                </p>
+            </div>
+        </footer>
+
+        <!-- End page content -->
+    </div>
+
+    <script>
+        // Script to open and close sidebar
+        function w3_open() {
+            document.getElementById("mySidebar").style.display = "block";
+        }
+
+        function w3_close() {
+            document.getElementById("mySidebar").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>
